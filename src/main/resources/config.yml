@@ -1,0 +1,11 @@
+# Configuration file for Lemon Hit
+prefix: "&e[Lemon Hit] &r"
+messages:
+  reloaded: "&aConfiguration has been reloaded successfully!"
+  added: "&aAdded &e%item% &ato the list."
+  already-exists: "&c%item% &cis already in the list!"
+  removed: "&aRemoved &e%item% &afrom the list."
+  not-found: "&c%item% &cwas not found in the list!"
+  no-permission: "&cYou do not have permission to use this command."
+items:
+  - "example_item"
