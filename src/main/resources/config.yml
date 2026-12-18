@@ -1,0 +1,32 @@
+# Configuration file for Lemon Hit (Block-only mode for normal players)
+# Supports legacy color codes (&a), hex RGB (&#FF5500), and gradients:
+#   <gradient:#FFAA00:#FFEE00>Lemon Hit</gradient>
+#   <smallcaps>your text</smallcaps>
+prefix: "<gradient:#FFAA00:#FFEE00><smallcaps>lemon hit</smallcaps></gradient> &8| &r"
+
+# Hide blocked commands from tab-complete for normal players
+hide-from-tab: true
+
+# Convert messages to small caps font automatically (unless <nosmallcaps> is used)
+small-caps-enabled: true
+
+messages:
+  reloaded: "&a<smallcaps>configuration reloaded!</smallcaps>"
+  added: "&a<smallcaps>added</smallcaps> &f/%command% &a<smallcaps>to blocked commands.</smallcaps>"
+  already-exists: "&c<smallcaps>command</smallcaps> &f/%command% &c<smallcaps>is already blocked!</smallcaps>"
+  removed: "&a<smallcaps>removed</smallcaps> &f/%command% &a<smallcaps>from blocked commands.</smallcaps>"
+  not-found: "&c<smallcaps>command</smallcaps> &f/%command% &c<smallcaps>was not found.</smallcaps>"
+  no-permission: "&c<smallcaps>you do not have permission!</smallcaps>"
+  blocked-command: "&#FF4444<smallcaps>you cannot use</smallcaps> &f/%command%"
+
+# Commands that are BLOCKED for normal players (lowercase, without '/')
+# Add any plugin command here or in-game with: /lemonhit add <command>
+blocked-commands:
+  - "plugins"
+  - "pl"
+  - "lp"
+  - "luckperms"
+  - "ver"
+  - "version"
+  - "about"
+  - "op"
